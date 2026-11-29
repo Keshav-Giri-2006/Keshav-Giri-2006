@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 404 428" role="img" aria-label="Profile. Name: Keshav Giri. Role: Pre-final year CSE Student. Institution: VIT Chennai. Focus: exploring AI agents for automation tasks, multi-agent systems, and working on university course projects. Interests: AI Agents and Automation, Multi-Agent Systems, Applied AI and Machine Learning, Software Engineering, Developer Tooling.">
+<title>Keshav Giri - profile</title>
+<style>
+text{font-family:'Courier New',Consolas,Menlo,monospace}
+.l{font-size:11px;letter-spacing:1px;fill:#9a88ee}
+.v{font-size:13.5px;fill:#f2f2ff}
+.cur{animation:blink 1.2s steps(1) infinite}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.cur{animation:none}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a22"/><stop offset="1" stop-color="#04040d"/></linearGradient>
+<pattern id="d" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".6" fill="#b8a8ff" fill-opacity=".09"/></pattern>
+</defs>
+<rect x="12" width="392" height="428" fill="url(#bg)"/>
+<rect x="12" width="392" height="428" fill="url(#d)"/>
+<text x="34" y="32" class="v"><tspan fill="#b8a8ff">~/keshav-giri</tspan><tspan fill="#EF0107"> $ </tspan>cat profile.md</text>
+<path d="M34 46H386" stroke="#2a2260"/>
+<text x="34" y="76" class="l">NAME</text><text x="132" y="76" class="v" font-weight="700">Keshav Giri</text>
+<text x="34" y="100" class="l">ROLE</text><text x="132" y="100" class="v">Pre-final year CSE Student</text>
+<text x="34" y="124" class="l">INSTITUTION</text><text x="132" y="124" class="v">VIT Chennai</text>
+<text x="34" y="160" class="l">FOCUS</text>
+<text x="132" y="160" class="v">Exploring AI agents for</text>
+<text x="132" y="180" class="v">automation tasks,</text>
+<text x="132" y="200" class="v">multi-agent systems, and</text>
+<text x="132" y="220" class="v">working on university</text>
+<text x="132" y="240" class="v">course projects.</text>
+<text x="34" y="278" class="l">INTERESTS</text>
+<g fill="#EF0107"><rect x="132" y="272" width="4" height="4"/><rect x="132" y="292" width="4" height="4"/><rect x="132" y="312" width="4" height="4"/><rect x="132" y="332" width="4" height="4"/><rect x="132" y="352" width="4" height="4"/></g>
+<text x="144" y="278" class="v">AI Agents &amp; Automation</text>
+<text x="144" y="298" class="v">Multi-Agent Systems</text>
+<text x="144" y="318" class="v">Applied AI / Machine Learning</text>
+<text x="144" y="338" class="v">Software Engineering</text>
+<text x="144" y="358" class="v">Developer Tooling</text>
+<text x="34" y="398" class="v" fill="#EF0107">$</text>
+<rect class="cur" x="48" y="387" width="8" height="14" fill="#b8a8ff"/>
+</svg>
