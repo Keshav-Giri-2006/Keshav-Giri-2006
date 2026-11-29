@@ -1,9 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 112" width="288" height="112" role="img" aria-label="Keshav Giri. Computer Science Engineering, VIT Chennai.">
-<title>Keshav Giri - Computer Science Engineering, VIT Chennai</title>
-<defs><linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#EF0107" stop-opacity="0"/><stop offset=".5" stop-color="#EF0107"/><stop offset="1" stop-color="#EF0107" stop-opacity="0"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 112" width="288" height="112" role="img" aria-label="Keshav Giri. Pre-final year, CSE Core, VIT Chennai.">
+<title>Keshav Giri - Pre-final year, CSE Core, VIT Chennai</title>
+<style>
+/* One-shot power-on, about 3.2s. Base styles are the final static banner; animations only run from hidden states (fill-mode: backwards). */
+.tnc{transform:translateX(296px);animation:tncv 1.2s cubic-bezier(.45,0,.55,1) .4s backwards}
+.tnn{animation:tnnf .32s linear 1s backwards}
+.tnr{transform-box:fill-box;transform-origin:center;animation:tnrv .4s cubic-bezier(.3,0,.2,1) 1.6s backwards}
+.tns1{animation:tnsv .5s ease-out 2s backwards}
+.tns2{animation:tnsv .5s ease-out 2.25s backwards}
+.tnl{opacity:0;animation:tnlv 3.2s linear backwards}
+@keyframes tncv{0%{transform:translateX(0)}100%{transform:translateX(296px)}}
+@keyframes tnnf{0%,100%{opacity:1}35%{opacity:.62}65%{opacity:.9}}
+@keyframes tnrv{0%{transform:scaleX(0);opacity:0}30%{opacity:1}100%{transform:scaleX(1);opacity:1}}
+@keyframes tnsv{0%{opacity:0;transform:translateY(2px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes tnlv{0%{opacity:0;transform:translateY(-3px)}8%{opacity:1}86%{opacity:1;transform:translateY(108px)}100%{opacity:0;transform:translateY(112px)}}
+@media (prefers-reduced-motion:reduce){.tnc,.tnn,.tnr,.tns1,.tns2,.tnl{animation:none!important}}
+</style>
+<defs><linearGradient id="tnrg" x1="0" x2="1"><stop offset="0" stop-color="#EF0107" stop-opacity="0"/><stop offset=".5" stop-color="#EF0107"/><stop offset="1" stop-color="#EF0107" stop-opacity="0"/></linearGradient></defs>
 <rect width="288" height="112" fill="#04040d"/>
-<text x="144" y="46" text-anchor="middle" font-family="'Courier New',Consolas,Menlo,monospace" font-size="32" font-weight="700" letter-spacing="4" fill="#fff">KESHAV GIRI</text>
-<rect x="24" y="58" width="240" height="2" fill="url(#r)"/>
-<text x="144" y="82" text-anchor="middle" font-family="'Courier New',Consolas,Menlo,monospace" font-size="13.5" letter-spacing="1.5" fill="#b8a8ff">COMPUTER SCIENCE ENGINEERING</text>
-<text x="144" y="100" text-anchor="middle" font-family="'Courier New',Consolas,Menlo,monospace" font-size="13.5" letter-spacing="1.5" fill="#b8a8ff">VIT CHENNAI</text>
+<text class="tnn" x="144" y="46" text-anchor="middle" font-family="'Courier New',Consolas,Menlo,monospace" font-size="32" font-weight="700" letter-spacing="4" fill="#fff">KESHAV GIRI</text>
+<g class="tnc"><rect x="0" y="0" width="288" height="54" fill="#04040d"/><rect x="-4" y="0" width="5" height="54" fill="#b8a8ff" fill-opacity=".14"/><rect x="0" y="0" width="1" height="54" fill="#b8a8ff" fill-opacity=".7"/></g>
+<rect class="tnr" x="24" y="58" width="240" height="2" fill="url(#tnrg)"/>
+<text class="tns1" x="144" y="82" text-anchor="middle" font-family="'Courier New',Consolas,Menlo,monospace" font-size="13.5" letter-spacing="1.5" fill="#b8a8ff">PRE-FINAL YEAR, CSE CORE</text>
+<text class="tns2" x="144" y="100" text-anchor="middle" font-family="'Courier New',Consolas,Menlo,monospace" font-size="13.5" letter-spacing="1.5" fill="#b8a8ff">VIT CHENNAI</text>
+<rect class="tnl" x="0" y="0" width="288" height="1" fill="#b8a8ff" fill-opacity=".28"/>
 </svg>
