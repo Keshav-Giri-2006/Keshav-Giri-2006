@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 20" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 28" width="780" height="28" aria-hidden="true">
 <style>
-.t{animation:run 9s cubic-bezier(.45,0,.55,1) infinite}
-.n{animation:pulse 4.5s ease-in-out infinite}
-@keyframes run{0%,50%{transform:translateX(724px)}88%,100%{transform:translateX(-140px)}}
-@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
-@media (prefers-reduced-motion:reduce){.t,.n{animation:none}.t{opacity:0}.n{opacity:.8}}
+.rbs{animation:rbrun 12s cubic-bezier(.45,0,.55,1) infinite}
+.rbn{animation:rbpulse 6s ease-in-out infinite}
+@keyframes rbrun{0%,45%{transform:translateX(780px)}73.33%,100%{transform:translateX(-140px)}}
+@keyframes rbpulse{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.rbs,.rbn{animation:none}.rbs{opacity:0}.rbn{opacity:.8}}
 </style>
 <defs>
-<linearGradient id="g" x1="1" x2="0"><stop offset="0" stop-color="#EF0107" stop-opacity="0"/><stop offset=".65" stop-color="#EF0107"/><stop offset=".9" stop-color="#b8a8ff"/><stop offset="1" stop-color="#fff"/></linearGradient>
-<clipPath id="c"><rect x="4" y="0" width="716" height="20"/></clipPath>
+<linearGradient id="rbg" x1="1" x2="0"><stop offset="0" stop-color="#EF0107" stop-opacity="0"/><stop offset=".65" stop-color="#EF0107"/><stop offset=".9" stop-color="#b8a8ff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<clipPath id="rbc"><rect x="4" y="0" width="772" height="28"/></clipPath>
 </defs>
-<path d="M1 2V14Q1 18 5 18H719Q723 18 723 14V2M326 18V11" fill="none" stroke="#6a56d6" stroke-opacity=".6" stroke-width="1.5"/>
-<g clip-path="url(#c)">
-<rect class="t" x="0" y="15" width="140" height="6" fill="url(#g)" opacity=".18"/>
-<rect class="t" x="0" y="16.75" width="140" height="2.5" fill="url(#g)"/>
+<path d="M1 0V12Q1 16 5 16H775Q779 16 779 12V0M288 16V9" fill="none" stroke="#6a56d6" stroke-opacity=".6" stroke-width="1.5"/>
+<g clip-path="url(#rbc)">
+<rect class="rbs" x="0" y="13" width="140" height="6" fill="url(#rbg)" opacity=".18"/>
+<rect class="rbs" x="0" y="14.75" width="140" height="2.5" fill="url(#rbg)"/>
 </g>
-<rect class="n" x="324" y="8" width="4" height="4" fill="#EF0107"/>
+<rect class="rbn" x="286" y="5" width="4" height="4" fill="#EF0107"/>
 </svg>

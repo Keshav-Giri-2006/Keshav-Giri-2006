@@ -1,37 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 404 428" role="img" aria-label="Profile. Name: Keshav Giri. Role: Pre-final year CSE Student. Institution: VIT Chennai. Focus: exploring AI agents for automation tasks, multi-agent systems, and working on university course projects. Interests: AI Agents and Automation, Multi-Agent Systems, Applied AI and Machine Learning, Software Engineering, Developer Tooling.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 374.63" width="492" height="374.63" role="img" aria-label="Profile. Name: Keshav Giri. Role: Pre-final year CSE Student. Institution: VIT Chennai. Focus: exploring AI agents for automation tasks, multi-agent systems, and working on university course projects. Interests: AI Agents and Automation, Multi-Agent Systems, Applied AI and Machine Learning, Software Engineering, Developer Tooling.">
 <title>Keshav Giri - profile</title>
 <style>
 text{font-family:'Courier New',Consolas,Menlo,monospace}
-.l{font-size:11px;letter-spacing:1px;fill:#9a88ee}
-.v{font-size:13.5px;fill:#f2f2ff}
-.cur{animation:blink 1.2s steps(1) infinite}
-@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.cur{animation:none}}
+.v{font-size:14px;fill:#f2f2ff}.l{font-size:11.5px;letter-spacing:1px;fill:#9a88ee}
+.pwr{animation:pwr 12s cubic-bezier(.45,0,.55,1) infinite}
+.pwk{animation:pwb 1.2s steps(1) infinite}
+@keyframes pwr{0%,28.33%{transform:translateY(-140px)}45%,100%{transform:translateY(374.63px)}}
+@keyframes pwb{0%,55%{opacity:1}56%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.pwk{animation:none}.pwr,.pwl{animation:none;opacity:0}}
 </style>
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a22"/><stop offset="1" stop-color="#04040d"/></linearGradient>
-<pattern id="d" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".6" fill="#b8a8ff" fill-opacity=".09"/></pattern>
+<linearGradient id="pwbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a22"/><stop offset="1" stop-color="#04040d"/></linearGradient>
+<linearGradient id="pwdn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EF0107" stop-opacity="0"/><stop offset=".65" stop-color="#EF0107"/><stop offset=".9" stop-color="#b8a8ff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="pwup" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#EF0107" stop-opacity="0"/><stop offset=".65" stop-color="#EF0107"/><stop offset=".9" stop-color="#b8a8ff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<pattern id="pwd" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".6" fill="#b8a8ff" fill-opacity=".09"/></pattern>
+<clipPath id="pwc"><rect x="0" y="0" width="492" height="374.63"/></clipPath>
 </defs>
-<rect x="12" width="392" height="428" fill="url(#bg)"/>
-<rect x="12" width="392" height="428" fill="url(#d)"/>
-<text x="34" y="32" class="v"><tspan fill="#b8a8ff">~/keshav-giri</tspan><tspan fill="#EF0107"> $ </tspan>cat profile.md</text>
-<path d="M34 46H386" stroke="#2a2260"/>
-<text x="34" y="76" class="l">NAME</text><text x="132" y="76" class="v" font-weight="700">Keshav Giri</text>
-<text x="34" y="100" class="l">ROLE</text><text x="132" y="100" class="v">Pre-final year CSE Student</text>
-<text x="34" y="124" class="l">INSTITUTION</text><text x="132" y="124" class="v">VIT Chennai</text>
-<text x="34" y="160" class="l">FOCUS</text>
-<text x="132" y="160" class="v">Exploring AI agents for</text>
-<text x="132" y="180" class="v">automation tasks,</text>
-<text x="132" y="200" class="v">multi-agent systems, and</text>
-<text x="132" y="220" class="v">working on university</text>
-<text x="132" y="240" class="v">course projects.</text>
-<text x="34" y="278" class="l">INTERESTS</text>
-<g fill="#EF0107"><rect x="132" y="272" width="4" height="4"/><rect x="132" y="292" width="4" height="4"/><rect x="132" y="312" width="4" height="4"/><rect x="132" y="332" width="4" height="4"/><rect x="132" y="352" width="4" height="4"/></g>
-<text x="144" y="278" class="v">AI Agents &amp; Automation</text>
-<text x="144" y="298" class="v">Multi-Agent Systems</text>
-<text x="144" y="318" class="v">Applied AI / Machine Learning</text>
-<text x="144" y="338" class="v">Software Engineering</text>
-<text x="144" y="358" class="v">Developer Tooling</text>
-<text x="34" y="398" class="v" fill="#EF0107">$</text>
-<rect class="cur" x="48" y="387" width="8" height="14" fill="#b8a8ff"/>
+<rect x="0" width="492" height="374.63" fill="url(#pwbg)"/>
+<rect x="0" width="492" height="374.63" fill="url(#pwd)"/>
+<text x="22" y="34" class="v"><tspan fill="#b8a8ff">~/keshav-giri</tspan><tspan fill="#EF0107"> $ </tspan>cat profile.md</text>
+<path d="M22 48H470" stroke="#2a2260"/>
+<text x="22" y="76" class="l">NAME</text>
+<text x="120" y="76" class="v" font-weight="700">Keshav Giri</text>
+<text x="22" y="98" class="l">ROLE</text>
+<text x="120" y="98" class="v">Pre-final year CSE Student</text>
+<text x="22" y="120" class="l">INSTITUTION</text>
+<text x="120" y="120" class="v">VIT Chennai</text>
+<text x="22" y="160" class="l">FOCUS</text>
+<text x="120" y="160" class="v">Exploring AI agents for automation tasks,</text>
+<text x="120" y="180" class="v">multi-agent systems, and working on</text>
+<text x="120" y="200" class="v">university course projects.</text>
+<text x="22" y="240" class="l">INTERESTS</text>
+<rect x="120" y="234" width="4" height="4" fill="#EF0107"/>
+<text x="132" y="240" class="v">AI Agents &amp; Automation</text>
+<rect x="120" y="254" width="4" height="4" fill="#EF0107"/>
+<text x="132" y="260" class="v">Multi-Agent Systems</text>
+<rect x="120" y="274" width="4" height="4" fill="#EF0107"/>
+<text x="132" y="280" class="v">Applied AI / Machine Learning</text>
+<rect x="120" y="294" width="4" height="4" fill="#EF0107"/>
+<text x="132" y="300" class="v">Software Engineering</text>
+<rect x="120" y="314" width="4" height="4" fill="#EF0107"/>
+<text x="132" y="320" class="v">Developer Tooling</text>
+<text x="22" y="354" class="v" fill="#EF0107">$</text>
+<rect class="pwk" x="36" y="343" width="8" height="14" fill="#b8a8ff"/>
+<path d="M1 0V374.63M491 0V374.63" fill="none" stroke="#6a56d6" stroke-opacity=".6" stroke-width="1.5"/>
+<g clip-path="url(#pwc)">
+<rect class="pwr" x="488.75" y="0" width="4.5" height="140" fill="url(#pwdn)" opacity=".18"/>
+<rect class="pwr" x="490.25" y="0" width="1.5" height="140" fill="url(#pwdn)"/>
+</g>
 </svg>

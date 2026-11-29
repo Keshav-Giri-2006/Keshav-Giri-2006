@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 112" width="288" height="112" role="img" aria-label="Keshav Giri. Computer Science Engineering, VIT Chennai.">
+<title>Keshav Giri - Computer Science Engineering, VIT Chennai</title>
+<defs><linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#EF0107" stop-opacity="0"/><stop offset=".5" stop-color="#EF0107"/><stop offset="1" stop-color="#EF0107" stop-opacity="0"/></linearGradient></defs>
+<rect width="288" height="112" fill="#04040d"/>
+<text x="144" y="46" text-anchor="middle" font-family="'Courier New',Consolas,Menlo,monospace" font-size="32" font-weight="700" letter-spacing="4" fill="#fff">KESHAV GIRI</text>
+<rect x="24" y="58" width="240" height="2" fill="url(#r)"/>
+<text x="144" y="82" text-anchor="middle" font-family="'Courier New',Consolas,Menlo,monospace" font-size="13.5" letter-spacing="1.5" fill="#b8a8ff">COMPUTER SCIENCE ENGINEERING</text>
+<text x="144" y="100" text-anchor="middle" font-family="'Courier New',Consolas,Menlo,monospace" font-size="13.5" letter-spacing="1.5" fill="#b8a8ff">VIT CHENNAI</text>
+</svg>

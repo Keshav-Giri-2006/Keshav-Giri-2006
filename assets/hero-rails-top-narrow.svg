@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 28" width="288" height="28" aria-hidden="true">
+<style>
+.nts{animation:ntrun 12s cubic-bezier(.45,0,.55,1) infinite}
+.ntn{animation:ntpulse 6s ease-in-out infinite}
+@keyframes ntrun{0%,20%{transform:translateX(-100px)}28.33%,100%{transform:translateX(288px)}}
+@keyframes ntpulse{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.nts,.ntn{animation:none}.nts{opacity:0}.ntn{opacity:.8}}
+</style>
+<defs>
+<linearGradient id="ntg" x1="0" x2="1"><stop offset="0" stop-color="#EF0107" stop-opacity="0"/><stop offset=".65" stop-color="#EF0107"/><stop offset=".9" stop-color="#b8a8ff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<clipPath id="ntc"><rect x="4" y="0" width="280" height="28"/></clipPath>
+</defs>
+<path d="M1 28V16Q1 12 5 12H283Q287 12 287 16V28" fill="none" stroke="#6a56d6" stroke-opacity=".6" stroke-width="1.5"/>
+<g clip-path="url(#ntc)">
+<rect class="nts" x="0" y="9" width="100" height="6" fill="url(#ntg)" opacity=".18"/>
+<rect class="nts" x="0" y="10.75" width="100" height="2.5" fill="url(#ntg)"/>
+</g>
+</svg>

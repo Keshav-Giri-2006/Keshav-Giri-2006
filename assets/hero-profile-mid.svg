@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 428" width="600" height="428" role="img" aria-label="Profile. Name: Keshav Giri. Role: Pre-final year CSE Student. Institution: VIT Chennai. Focus: exploring AI agents for automation tasks, multi-agent systems, and working on university course projects. Interests: AI Agents and Automation, Multi-Agent Systems, Applied AI and Machine Learning, Software Engineering, Developer Tooling.">
+<title>Keshav Giri - profile</title>
+<style>
+text{font-family:'Courier New',Consolas,Menlo,monospace}
+.v{font-size:13px;fill:#f2f2ff}.l{font-size:10.5px;letter-spacing:1px;fill:#9a88ee}
+.pmr{animation:pmr 12s cubic-bezier(.45,0,.55,1) infinite}
+.pmk{animation:pmb 1.2s steps(1) infinite}
+.pml{animation:pml 12s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes pmr{0%,45%{transform:translateY(-140px)}55%,100%{transform:translateY(428px)}}
+@keyframes pmb{0%,55%{opacity:1}56%,100%{opacity:0}}
+@keyframes pml{0%,64%{transform:translateY(428px)}73.33%,100%{transform:translateY(-140px)}}
+@media (prefers-reduced-motion:reduce){.pmk{animation:none}.pmr,.pml{animation:none;opacity:0}}
+</style>
+<defs>
+<linearGradient id="pmbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a22"/><stop offset="1" stop-color="#04040d"/></linearGradient>
+<linearGradient id="pmdn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EF0107" stop-opacity="0"/><stop offset=".65" stop-color="#EF0107"/><stop offset=".9" stop-color="#b8a8ff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="pmup" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#EF0107" stop-opacity="0"/><stop offset=".65" stop-color="#EF0107"/><stop offset=".9" stop-color="#b8a8ff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<pattern id="pmd" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".6" fill="#b8a8ff" fill-opacity=".09"/></pattern>
+<clipPath id="pmc"><rect x="156" y="0" width="288" height="428"/></clipPath>
+</defs>
+<rect x="156" width="288" height="428" fill="url(#pmbg)"/>
+<rect x="156" width="288" height="428" fill="url(#pmd)"/>
+<text x="176" y="30" class="v"><tspan fill="#b8a8ff">~/keshav-giri</tspan><tspan fill="#EF0107"> $ </tspan>cat profile.md</text>
+<path d="M176 44H424" stroke="#2a2260"/>
+<text x="176" y="68" class="l">NAME</text>
+<text x="176" y="86" class="v" font-weight="700">Keshav Giri</text>
+<text x="176" y="110" class="l">ROLE</text>
+<text x="176" y="128" class="v">Pre-final year CSE Student</text>
+<text x="176" y="152" class="l">INSTITUTION</text>
+<text x="176" y="170" class="v">VIT Chennai</text>
+<text x="176" y="194" class="l">FOCUS</text>
+<text x="176" y="212" class="v">Exploring AI agents for</text>
+<text x="176" y="230" class="v">automation tasks, multi-agent</text>
+<text x="176" y="248" class="v">systems, and working on</text>
+<text x="176" y="266" class="v">university course projects.</text>
+<text x="176" y="292" class="l">INTERESTS</text>
+<rect x="176" y="305" width="4" height="4" fill="#EF0107"/>
+<text x="188" y="310" class="v">AI Agents &amp; Automation</text>
+<rect x="176" y="323" width="4" height="4" fill="#EF0107"/>
+<text x="188" y="328" class="v">Multi-Agent Systems</text>
+<rect x="176" y="341" width="4" height="4" fill="#EF0107"/>
+<text x="188" y="346" class="v">Applied AI / Machine Learning</text>
+<rect x="176" y="359" width="4" height="4" fill="#EF0107"/>
+<text x="188" y="364" class="v">Software Engineering</text>
+<rect x="176" y="377" width="4" height="4" fill="#EF0107"/>
+<text x="188" y="382" class="v">Developer Tooling</text>
+<text x="176" y="412" class="v" fill="#EF0107">$</text>
+<rect class="pmk" x="189" y="402" width="8" height="13" fill="#b8a8ff"/>
+<path d="M157 0V428M443 0V428" fill="none" stroke="#6a56d6" stroke-opacity=".6" stroke-width="1.5"/>
+<g clip-path="url(#pmc)">
+<rect class="pmr" x="440.75" y="0" width="4.5" height="140" fill="url(#pmdn)" opacity=".18"/>
+<rect class="pmr" x="442.25" y="0" width="1.5" height="140" fill="url(#pmdn)"/>
+<rect class="pml" x="154.75" y="0" width="4.5" height="140" fill="url(#pmup)" opacity=".18"/>
+<rect class="pml" x="156.25" y="0" width="1.5" height="140" fill="url(#pmup)"/>
+</g>
+</svg>

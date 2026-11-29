@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4 374.63" width="4" height="374.63" aria-hidden="true">
+<style>
+.els{animation:elrun 12s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes elrun{0%,73.33%{transform:translateY(374.63px)}90%,100%{transform:translateY(-140px)}}
+@media (prefers-reduced-motion:reduce){.els{animation:none;opacity:0}}
+</style>
+<defs>
+<linearGradient id="elg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#EF0107" stop-opacity="0"/><stop offset=".65" stop-color="#EF0107"/><stop offset=".9" stop-color="#b8a8ff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<clipPath id="elc"><rect x="-2" y="0" width="8" height="374.63"/></clipPath>
+</defs>
+<rect width="4" height="374.63" fill="#04040d"/>
+<path d="M1 0V374.63" fill="none" stroke="#6a56d6" stroke-opacity=".6" stroke-width="1.5"/>
+<g clip-path="url(#elc)">
+<rect class="els" x="-1.25" y="0" width="4.5" height="140" fill="url(#elg)" opacity=".18"/>
+<rect class="els" x="0.25" y="0" width="1.5" height="140" fill="url(#elg)"/>
+</g>
+</svg>
