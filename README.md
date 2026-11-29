@@ -11,4 +11,12 @@
 </div>
 <!-- ============ END HERO ============ -->
 
+<!-- ============ PROFILE SIGNAL ============ -->
+<div align="center">
+
+<picture><source media="(max-width: 1249px)" srcset="assets/profile-signal-narrow.svg"><img src="assets/profile-signal.svg" alt="Profile signal: GitHub stars, all-time contributions, public repositories and followers, auto-updated."></picture>
+
+</div>
+<!-- ============ END PROFILE SIGNAL ============ -->
+
 <!-- Future sections are developed in separate conversations and inserted below this line. -->

@@ -1,0 +1,47 @@
+name: Profile Signal
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+# Least privilege by default; only the update job may write.
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-signal
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write # used only by the commit step, via the built-in GITHUB_TOKEN
+    steps:
+      - uses: actions/checkout@v4
+
+      # Metric fetch: uses ONLY the read-only PROFILE_SIGNAL_TOKEN secret.
+      - name: Fetch metrics
+        env:
+          PROFILE_SIGNAL_TOKEN: ${{ secrets.PROFILE_SIGNAL_TOKEN }}
+        run: node scripts/profile-signal/fetch.mjs
+
+      - name: Render SVGs
+        run: node scripts/profile-signal/render.mjs
+
+      # Publishing: uses the built-in GITHUB_TOKEN (persisted by checkout).
+      # Commits only when a generated file actually changed.
+      - name: Commit if changed
+        run: |
+          paths="scripts/profile-signal/metrics.json assets/profile-signal.svg assets/profile-signal-narrow.svg"
+          if [ -z "$(git status --porcelain -- $paths)" ]; then
+            echo "No metric changes; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- $paths
+          git commit -m "Update Profile Signal"
+          git push
