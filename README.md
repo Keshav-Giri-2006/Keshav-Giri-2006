@@ -19,4 +19,14 @@
 </div>
 <!-- ============ END PROFILE SIGNAL ============ -->
 
+<!-- ============ PROJECTS ============ -->
+<div align="center">
+
+<img src="assets/projects-header.svg" alt="PROJECTS.EXE, arcade select. Four projects loaded. Click a cartridge to open its repository."><br>
+<a href="https://github.com/Keshav-Giri-2006/ChennaiFlood-Twin"><img src="assets/projects-tile-chennai-flood-twin.svg" alt="ChennaiFlood-Twin: AI urban flood digital twin and decision support. Python." width="384"></a>&nbsp;<a href="https://github.com/Keshav-Giri-2006/dsa-interact"><img src="assets/projects-tile-dsa-interact.svg" alt="dsa-interact: gamified learning platform for DSA, an HCI project. HTML." width="384"></a><br>
+<a href="https://github.com/Keshav-Giri-2006/mentormatch-ai"><img src="assets/projects-tile-mentormatch-ai.svg" alt="mentormatch-ai: matches teachers and students by learning style. JavaScript." width="384"></a>&nbsp;<a href="https://github.com/Keshav-Giri-2006/SeaSentinel"><img src="assets/projects-tile-seasentinel.svg" alt="SeaSentinel: SIH 2025 attempt, ocean hazard alerts. JavaScript." width="384"></a>
+
+</div>
+<!-- ============ END PROJECTS ============ -->
+
 <!-- Future sections are developed in separate conversations and inserted below this line. -->

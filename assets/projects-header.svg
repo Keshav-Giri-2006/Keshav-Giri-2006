@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 112" width="780" height="112" role="img" aria-label="PROJECTS.EXE, arcade select. Four projects loaded. Click a cartridge to open its repository.">
+<title>PROJECTS.EXE - Arcade Select</title>
+<style>
+/* One-shot boot about 3.2s, then a blinking cursor. Base styles are the final static header. */
+.pw{animation:pw .9s linear .2s backwards}
+.cur{animation:cur 1.1s steps(1) 3.2s infinite}
+@keyframes pw{0%{opacity:0}20%{opacity:.9}32%{opacity:.2}50%{opacity:1}62%{opacity:.5}100%{opacity:1}}
+@keyframes cv{0%{transform:translateX(0)}100%{transform:translateX(340px)}}
+@keyframes cur{0%{opacity:1}50%{opacity:0}}
+.cv{transform:translateX(340px)}
+@media (prefers-reduced-motion:reduce){.pw,.cur,.cv{animation:none!important}}
+</style>
+<rect width="780" height="112" fill="#04040d"/>
+<polygon points="7,1 773,1 773,7 779,7 779,105 773,105 773,111 7,111 7,105 1,105 1,7 7,7" fill="#080a1c" stroke="#35e0f0" stroke-opacity=".4" stroke-width="2"/>
+<g class="pw">
+<text x="26" y="58" font-family="'Courier New',Consolas,Menlo,monospace" font-size="40" font-weight="700" letter-spacing="4" fill="#35e0f0">PROJECTS.EXE</text>
+<text x="28" y="84" font-family="'Courier New',Consolas,Menlo,monospace" font-size="14" letter-spacing="6" fill="#b8a8ff">ARCADE SELECT</text>
+<rect x="28" y="94" width="236" height="2" fill="#ef0107" fill-opacity=".85"/>
+</g>
+<g font-family="'Courier New',Consolas,Menlo,monospace" font-size="13" letter-spacing="1">
+<text x="440" y="34" fill="#7f86b5">&gt; LOADING ARCADE SELECT ...... <tspan fill="#3ddc84">OK</tspan></text>
+<text x="440" y="56" fill="#7f86b5">&gt; 4 CARTRIDGES FOUND ......... <tspan fill="#3ddc84">OK</tspan></text>
+<text x="440" y="78" fill="#b8a8ff">&gt; SELECTOR READY</text>
+<rect class="cur" x="590" y="67" width="8" height="13" fill="#35e0f0"/>
+<text x="440" y="100" font-size="10" letter-spacing="2" fill="#7f86b5">CLICK A CARTRIDGE TO OPEN ITS REPO</text>
+</g>
+<clipPath id="cc"><rect x="430" y="0" width="338" height="112"/></clipPath>
+<g clip-path="url(#cc)">
+<rect class="cv" style="animation:cv .7s steps(22) 1.0s backwards" x="436" y="18" width="330" height="20" fill="#080a1c"/>
+<rect class="cv" style="animation:cv .7s steps(22) 1.8s backwards" x="436" y="40" width="330" height="20" fill="#080a1c"/>
+<rect class="cv" style="animation:cv .7s steps(22) 2.6s backwards" x="436" y="62" width="330" height="20" fill="#080a1c"/>
+</g>
+</svg>
