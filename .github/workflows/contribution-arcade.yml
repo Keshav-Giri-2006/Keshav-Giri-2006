@@ -1,0 +1,60 @@
+name: Contribution Arcade
+
+# Regenerates the CIRCUIT.RUN contribution arcade SVGs and publishes them to the
+# non-default `arcade-assets` branch. Nothing is committed to main by this workflow, and the
+# arcade-assets branch is not the default branch, so these commits cannot feed back into the
+# contribution counts or trigger other workflows (schedule + manual dispatch only).
+on:
+  schedule:
+    - cron: "43 */6 * * *"
+  workflow_dispatch:
+
+# Least privilege by default; only the update job may write, and only via the built-in token.
+permissions:
+  contents: read
+
+concurrency:
+  group: contribution-arcade
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # used only by the publish step (built-in token, arcade-assets branch)
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # ARCADE_TOKEN is read-only. It is used by these two steps only and never reaches publishing.
+      - name: Verify ARCADE_TOKEN is authenticated and read-only
+        env:
+          ARCADE_TOKEN: ${{ secrets.ARCADE_TOKEN }}
+        run: node scripts/contribution-arcade/verify-token.mjs
+
+      - name: Run tests
+        run: node --test scripts/contribution-arcade/test/*.test.mjs
+
+      - name: Fetch public contribution data
+        env:
+          ARCADE_TOKEN: ${{ secrets.ARCADE_TOKEN }}
+        run: node scripts/contribution-arcade/fetch.mjs
+
+      - name: Render SVGs
+        run: node scripts/contribution-arcade/render.mjs scripts/contribution-arcade/data.json out
+
+      - name: Validate output
+        run: node scripts/contribution-arcade/validate-output.mjs out scripts/contribution-arcade/data.json
+
+      # Publishing: built-in GITHUB_TOKEN only. Pushes to arcade-assets, never force, never main.
+      - name: Publish to arcade-assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: bash scripts/contribution-arcade/publish.sh out scripts/contribution-arcade/data.json
