@@ -1,0 +1,30 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACHIEVEMENT.ARCHIVE prototype (local only, not part of the README)</title>
+<body style="margin:0;background:#0d1117;color:#e6edf3;font-family:sans-serif">
+<style>
+img{max-width:100%;vertical-align:top}
+h2{font:600 13px/1 monospace;letter-spacing:.1em;color:#7d8590;margin:36px 0 12px;text-transform:uppercase}
+button{font:12px monospace;background:#161b22;color:#e6edf3;border:1px solid #30363d;border-radius:6px;padding:4px 10px;cursor:pointer;margin-left:8px}
+.phone{width:375px;max-width:100%;margin:0 auto;padding:12px 0;border:1px dashed #30363d}
+</style>
+<div style="max-width:888px;margin:24px auto;padding:0 16px">
+
+<h2>README-shaped block (same &lt;picture&gt; breakpoint as Contribution Arcade, 641px) <button onclick="location.reload()">replay animation</button></h2>
+<div align="center">
+<picture><source media="(max-width: 641px)" srcset="out/achievement-archive-narrow.svg"><img src="out/achievement-archive.svg" alt="ACHIEVEMENT.ARCHIVE, unlocked record. GitHub achievements Pull Shark and YOLO."></picture>
+</div>
+
+<h2>Desktop, reduced-motion final state (static)</h2>
+<div align="center"><img src="out/achievement-archive-static.svg" alt=""></div>
+
+<h2>Mobile, 375px frame <button onclick="location.reload()">replay animation</button></h2>
+<div class="phone" align="center"><img src="out/achievement-archive-narrow.svg" alt=""></div>
+
+<h2>Mobile, reduced-motion final state (static)</h2>
+<div class="phone" align="center"><img src="out/achievement-archive-narrow-static.svg" alt=""></div>
+
+<p style="font:12px monospace;color:#7d8590;margin-top:36px">Resize the window below 641px to see the README block switch to the narrow variant. Your OS "reduce motion" setting also applies to the animated files directly.</p>
+</div>
+</body>
