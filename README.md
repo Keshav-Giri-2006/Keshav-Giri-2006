@@ -37,4 +37,12 @@
 </div>
 <!-- ============ END CONTRIBUTION ARCADE ============ -->
 
+<!-- ============ ACHIEVEMENT ARCHIVE ============ -->
+<div align="center">
+
+<picture><source media="(prefers-reduced-motion: reduce) and (max-width: 641px)" srcset="scripts/achievements/out/achievement-archive-narrow-static.svg"><source media="(prefers-reduced-motion: reduce)" srcset="scripts/achievements/out/achievement-archive-static.svg"><source media="(max-width: 641px)" srcset="scripts/achievements/out/achievement-archive-narrow.svg"><img src="scripts/achievements/out/achievement-archive.svg" alt="ACHIEVEMENT.ARCHIVE, unlocked record. Two GitHub achievements unlocked: Pull Shark and YOLO."></picture>
+
+</div>
+<!-- ============ END ACHIEVEMENT ARCHIVE ============ -->
+
 <!-- Future sections are developed in separate conversations and inserted below this line. -->
