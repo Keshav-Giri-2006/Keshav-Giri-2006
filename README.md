@@ -29,4 +29,12 @@
 </div>
 <!-- ============ END PROJECTS ============ -->
 
+<!-- ============ CONTRIBUTION ARCADE ============ -->
+<div align="center">
+
+<picture><source media="(prefers-reduced-motion: reduce) and (max-width: 641px)" srcset="https://raw.githubusercontent.com/Keshav-Giri-2006/Keshav-Giri-2006/arcade-assets/arcade-stage-narrow.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Keshav-Giri-2006/Keshav-Giri-2006/arcade-assets/arcade-stage.svg"><source media="(max-width: 641px)" srcset="https://raw.githubusercontent.com/Keshav-Giri-2006/Keshav-Giri-2006/arcade-assets/arcade-run-narrow.svg"><img src="https://raw.githubusercontent.com/Keshav-Giri-2006/Keshav-Giri-2006/arcade-assets/arcade-run.svg" alt="ARCADE.OS, CIRCUIT.RUN. A contribution calendar with an animated signal, the top five record days, player stats, a co-op lobby and guest missions. Updated automatically."></picture>
+
+</div>
+<!-- ============ END CONTRIBUTION ARCADE ============ -->
+
 <!-- Future sections are developed in separate conversations and inserted below this line. -->
