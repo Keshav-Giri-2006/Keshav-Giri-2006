@@ -1,0 +1,4 @@
+# Contribution Arcade: generated at run time and published to the arcade-assets branch only.
+/assets/arcade-*.svg
+/scripts/contribution-arcade/data.json
+/scripts/contribution-arcade/out/
