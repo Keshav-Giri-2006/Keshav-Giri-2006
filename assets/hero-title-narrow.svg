@@ -13,13 +13,17 @@
 @keyframes tnrv{0%{transform:scaleX(0);opacity:0}30%{opacity:1}100%{transform:scaleX(1);opacity:1}}
 @keyframes tnsv{0%{opacity:0;transform:translateY(2px)}100%{opacity:1;transform:translateY(0)}}
 @keyframes tnlv{0%{opacity:0;transform:translateY(-3px)}8%{opacity:1}86%{opacity:1;transform:translateY(108px)}100%{opacity:0;transform:translateY(112px)}}
-@media (prefers-reduced-motion:reduce){.tnc,.tnn,.tnr,.tns1,.tns2,.tnl{animation:none!important}}
+/* Ambient: after the intro, a soft highlight crosses the red rule for ~2.4s of every 8s; parked invisible otherwise. */
+.tnh{opacity:0;animation:tnhv 8s linear 4.4s infinite}
+@keyframes tnhv{0%{transform:translateX(-40px);opacity:0}4%{opacity:.8}26%{opacity:.8}30%{transform:translateX(240px);opacity:0}100%{transform:translateX(240px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.tnc,.tnn,.tnr,.tns1,.tns2,.tnl,.tnh{animation:none!important}}
 </style>
-<defs><linearGradient id="tnrg" x1="0" x2="1"><stop offset="0" stop-color="#EF0107" stop-opacity="0"/><stop offset=".5" stop-color="#EF0107"/><stop offset="1" stop-color="#EF0107" stop-opacity="0"/></linearGradient></defs>
+<defs><linearGradient id="tnrg" x1="0" x2="1"><stop offset="0" stop-color="#EF0107" stop-opacity="0"/><stop offset=".5" stop-color="#EF0107"/><stop offset="1" stop-color="#EF0107" stop-opacity="0"/></linearGradient><linearGradient id="tnhg" x1="0" x2="1"><stop offset="0" stop-color="#ffd0d2" stop-opacity="0"/><stop offset=".5" stop-color="#ffd0d2"/><stop offset="1" stop-color="#ffd0d2" stop-opacity="0"/></linearGradient><clipPath id="tnhc"><rect x="24" y="58" width="240" height="2"/></clipPath></defs>
 <rect width="288" height="112" fill="#04040d"/>
 <text class="tnn" x="144" y="46" text-anchor="middle" font-family="'Courier New',Consolas,Menlo,monospace" font-size="32" font-weight="700" letter-spacing="4" fill="#fff">KESHAV GIRI</text>
 <g class="tnc"><rect x="0" y="0" width="288" height="54" fill="#04040d"/><rect x="-4" y="0" width="5" height="54" fill="#b8a8ff" fill-opacity=".14"/><rect x="0" y="0" width="1" height="54" fill="#b8a8ff" fill-opacity=".7"/></g>
 <rect class="tnr" x="24" y="58" width="240" height="2" fill="url(#tnrg)"/>
+<g clip-path="url(#tnhc)"><rect class="tnh" x="24" y="58" width="40" height="2" fill="url(#tnhg)"/></g>
 <text class="tns1" x="144" y="82" text-anchor="middle" font-family="'Courier New',Consolas,Menlo,monospace" font-size="13.5" letter-spacing="1.5" fill="#b8a8ff">PRE-FINAL YEAR, CSE CORE</text>
 <text class="tns2" x="144" y="100" text-anchor="middle" font-family="'Courier New',Consolas,Menlo,monospace" font-size="13.5" letter-spacing="1.5" fill="#b8a8ff">VIT CHENNAI</text>
 <rect class="tnl" x="0" y="0" width="288" height="1" fill="#b8a8ff" fill-opacity=".28"/>

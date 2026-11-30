@@ -147,8 +147,13 @@ text{font-family:'Courier New',Consolas,Menlo,monospace}
 @keyframes sg{from{opacity:.1}}
 @keyframes sw{0%{transform:translateX(-80px);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translateX(${sweepTo}px);opacity:0}}
 @keyframes ed{from{stroke-opacity:.15}}
+/* Ambient (post-intro, decorative only; never touches metric values or meter segments): a faint scanline every 16s and a gentle status-light pulse. */
+.scan{opacity:0;transform:translateY(-4px);animation:sc 16s linear 6s infinite}
+.pulse{animation:pu 4s ease-in-out 4s infinite}
+@keyframes sc{0%{transform:translateY(-4px);opacity:0}2%{opacity:1}20%{opacity:1}22%{transform:translateY(${H + 4}px);opacity:0}100%{transform:translateY(${H + 4}px);opacity:0}}
+@keyframes pu{0%,100%{opacity:1}50%{opacity:.45}}
 @keyframes gl{0%,100%{opacity:0}45%{opacity:.85}}
-@media (prefers-reduced-motion:reduce){.a,.sweep,.edge,.glow{animation:none!important}}
+@media (prefers-reduced-motion:reduce){.a,.sweep,.edge,.glow,.scan,.pulse{animation:none!important}}
 </style>
 <defs>
 <linearGradient id="psbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a22"/><stop offset="1" stop-color="#04040d"/></linearGradient>
@@ -160,12 +165,12 @@ text{font-family:'Courier New',Consolas,Menlo,monospace}
 <rect x=".5" y=".5" width="${L.W - 1}" height="${H - 1}" rx="10" fill="url(#psln)"/>
 <rect class="edge" x=".5" y=".5" width="${L.W - 1}" height="${H - 1}" rx="10" fill="none" stroke="#2f4fd0" stroke-opacity=".85"/>
 <text x="${L.pad}" y="23" class="hd">&gt; ${narrow ? "SIGNAL" : "PROFILE_SIGNAL"}.sys</text>
-<circle cx="${L.W - L.pad - 80}" cy="19.5" r="3" fill="#3ddc84"/>
+<circle class="pulse" cx="${L.W - L.pad - 80}" cy="19.5" r="3" fill="#3ddc84"/>
 <text x="${L.W - L.pad}" y="23" text-anchor="end" class="hs">AUTO-SYNC</text>
 <line x1="${L.pad}" y1="34" x2="${L.W - L.pad}" y2="34" stroke="#2f4fd0" stroke-opacity=".5"/>
 ${cards}
 <text x="${L.W / 2}" y="${cardsEnd + 21}" text-anchor="middle" class="ft">${L.footer}</text>
-<g clip-path="url(#pscl)"><rect class="sweep" x="0" y="0" width="80" height="${H}" fill="url(#pssw)"/></g>
+<g clip-path="url(#pscl)"><rect class="sweep" x="0" y="0" width="80" height="${H}" fill="url(#pssw)"/><rect class="scan" x="0" y="0" width="${L.W}" height="1.5" fill="#b8a8ff" fill-opacity=".16"/></g>
 <rect class="glow" x=".5" y=".5" width="${L.W - 1}" height="${H - 1}" rx="10" fill="none" stroke="#4da3ff" stroke-width="1.5"/>
 </svg>
 `;
