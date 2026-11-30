@@ -19,6 +19,14 @@
 </div>
 <!-- ============ END PROFILE SIGNAL ============ -->
 
+<!-- ============ ARMORY ============ -->
+<div align="center">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/armory/prototype/armory-static.svg"><img src="assets/armory/prototype/armory.svg" alt="ARMORY.EXE, loadout inventory. 48 technologies in seven categories: core languages, AI and machine learning, backend and data, frontend, embedded, deployment, and developer tools."></picture>
+
+</div>
+<!-- ============ END ARMORY ============ -->
+
 <!-- ============ PROJECTS ============ -->
 <div align="center">
 
