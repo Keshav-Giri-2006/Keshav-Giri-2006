@@ -2,10 +2,10 @@
   "login": "Keshav-Giri-2006",
   "window": {
     "from": "2025-11-30",
-    "to": "2026-12-01",
-    "dayCount": 367,
+    "to": "2026-12-02",
+    "dayCount": 368,
     "startedAt": "2025-11-29T18:30:00Z",
-    "endedAt": "2026-12-01T18:29:59Z"
+    "endedAt": "2026-12-02T18:29:59Z"
   },
   "days": [
     {
@@ -1840,6 +1840,11 @@
     },
     {
       "date": "2026-12-01",
+      "count": 0,
+      "level": "NONE"
+    },
+    {
+      "date": "2026-12-02",
       "count": 0,
       "level": "NONE"
     }
