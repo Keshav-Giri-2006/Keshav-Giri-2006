@@ -1,48 +1,13 @@
 {
   "login": "Keshav-Giri-2006",
   "window": {
-    "from": "2025-11-30",
-    "to": "2026-12-05",
-    "dayCount": 371,
+    "from": "2025-12-07",
+    "to": "2026-12-06",
+    "dayCount": 365,
     "startedAt": "2025-11-29T18:30:00Z",
-    "endedAt": "2026-12-05T18:29:59Z"
+    "endedAt": "2026-12-06T18:29:59Z"
   },
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": "NONE"
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1860,6 +1825,11 @@
     },
     {
       "date": "2026-12-05",
+      "count": 0,
+      "level": "NONE"
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "level": "NONE"
     }
