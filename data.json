@@ -1,48 +1,13 @@
 {
   "login": "Keshav-Giri-2006",
   "window": {
-    "from": "2025-12-21",
-    "to": "2026-12-26",
-    "dayCount": 371,
-    "startedAt": "2025-12-20T18:30:00Z",
-    "endedAt": "2026-12-26T18:29:59Z"
+    "from": "2025-12-28",
+    "to": "2026-12-28",
+    "dayCount": 366,
+    "startedAt": "2025-12-27T18:30:00Z",
+    "endedAt": "2026-12-28T18:29:59Z"
   },
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 4,
-      "level": "SECOND_QUARTILE"
-    },
-    {
-      "date": "2025-12-22",
-      "count": 3,
-      "level": "FIRST_QUARTILE"
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": "NONE"
-    },
     {
       "date": "2025-12-28",
       "count": 0,
@@ -1862,6 +1827,16 @@
       "date": "2026-12-26",
       "count": 0,
       "level": "NONE"
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0,
+      "level": "NONE"
+    },
+    {
+      "date": "2026-12-28",
+      "count": 0,
+      "level": "NONE"
     }
   ],
   "top": [
@@ -1892,17 +1867,17 @@
     }
   ],
   "stats": {
-    "denominator": 77,
+    "denominator": 70,
     "rows": [
       {
         "key": "commits",
-        "count": 64,
-        "percent": 83.1
+        "count": 59,
+        "percent": 84.3
       },
       {
         "key": "pullRequests",
         "count": 6,
-        "percent": 7.8
+        "percent": 8.6
       },
       {
         "key": "issues",
@@ -1916,11 +1891,11 @@
       },
       {
         "key": "repositories",
-        "count": 7,
-        "percent": 9.1
+        "count": 5,
+        "percent": 7.1
       }
     ],
-    "tracked": 77,
+    "tracked": 70,
     "reconciled": true,
     "difference": 0
   },
